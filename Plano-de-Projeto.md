@@ -26,13 +26,14 @@ Dessa forma, os alicerces principais da melhoria consistem na construção de um
 | :-: | :-: | :-: | :-: |
 | Documento de Riscos | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
 | Plano de Gerenciamento de Recursos Humanos | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
-|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Portfolio Backlog | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Especificação Suplementar | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Roadmap | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Backlog do time | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Documento de Gestão de Configuração de Software | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Plano de Projeto | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Objetivos de Melhoria | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Cronograma | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Plano de Implantação | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Processo de desenvolvimento | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Cronograma de desenvolvimento | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
