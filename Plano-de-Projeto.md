@@ -59,7 +59,7 @@ Os recursos materiais e de infraestrutura a serem utilizados durante a execuçã
 * Quadro branco
 * Computadores
 
-## 5. Riscos
+## 4. Riscos
 
 | Risco | Probabilidade | Impacto | Prioridade | Ação de mitigação | Ação de contingência |
 | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -67,3 +67,21 @@ Os recursos materiais e de infraestrutura a serem utilizados durante a execuçã
 | Não cumprimento do cronograma | Média | Alta | Alta | Reuniões de controle sobre o progresso | Elaboração de um novo cronograma |
 | Falha na comunicação com a coordenadora do projeto | Baixa | Alto | Alta | Reuniões constantes com a coordenadora do projeto | Conseguir meios para poder se comunicar com a coordenadora |
 | Não entrega dos resultados da melhoria de processo | Média | Alta | Alta | Trabalho constante por parte dos membros | Entrega dos resultados após o fim da disciplina |
+
+## 5. Plano de comunicações relevantes
+
+| Comunicação | Remetente | Destinatário | Evento deflagrador | Forma de comunicação |
+| :-: | :-: | :-: | :-: | :-: |
+| Aprovação do plano de projeto | Coordenadora do projeto | Gerência de projeto | Finalização da definição do plano de projeto | Reunião |
+| Aprovação do processo de MPS | Coordenadora do projeto | Gerência de projeto | Finalização da definição do processo de MPS | Reunião |
+| Divulgação das atas de reunião | Gerência de projeto | Gerência de projeto | Finalização das reuniões  quinzenais com a coordenadora do projeto | Reunião |
+| Divulgação dos resultados | Gerência de projeto | Todos | Finalização do projeto | Reunião |
+
+## 6. Plano de monitoramento a ser executado pela gerência de projeto
+
+O acompanhamento deste projeto será realizado a cada duas semanas. A cada reunião com a coordenadora do projeto deverá ser gerado um documento contendo o que foi decidido, de forma sucinta.
+
+
+
+
+ 
