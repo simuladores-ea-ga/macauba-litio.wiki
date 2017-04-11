@@ -1,28 +1,67 @@
 ## Fase iniciação
 ### Selecionar contexto
+* **Descrição:** Consiste em selecionar o contexto que será o alvo do processo de melhoria de processos.
+* **Produto:** Plano de projeto.
+
 ### Definir escopo
+* **Descrição:** Definição da abrangência (escopo) da melhoria de processos no contexto selecionado.
+* **Produto:** Plano de projeto.
+
 ### Preparar infraestrutura
+* **Descrição:** Quando o Plano de Projeto for aprovado pela gerente sênior, é necessário definir a infraestrutura necessária para o processo de melhoria de processos.
+* **Produto:** Nenhum.
 
 ## Fase diagnóstico
 ### Definir objetivos de melhoria
+* **Descrição:** Definir quais são os objetivos de melhoria que deve ser alcançado com a melhoria de processos.
+* **Produto:** Objetivos de melhorias.
+
 ### Definir ações para as melhorias
+* **Descrição:** Definir como será atingido as melhorias definidas na atividade anterior através de ações e quando devem ser feitas.
+* **Produto:** Objetivos de melhorias e cronograma.
 
 ## Fase planejamento
 Os subprocessos definidos nessa fase estão descritos mais a frente neste documento.
 ### Definir prioridades
+* **Descrição:** Após a definição dos processos a serem aplicados, a equipe de gerência de projeto irá definir quais são os processos prioritários a serem aplicados no projeto.
+* **Produto:** Nenhum.
 ### Definir processo de implantação
+* **Descrição:** Definidas as prioridades, o processo de implantação de MPS é definido pela equipe de gerência e validado com a gerente sênior.
+* **Produto:** Plano de implantação.
+
 
 ## Fase ação
 ### Definir processo de desenvolvimento do projeto
+* **Descrição:** Com base no plano de implantação, é construído um processo de desenvolvimento para o projeto com base no _framework Scrum_.
+* **Produto:** Processo de desenvolvimento.
+
 ### Definir cronograma de desenvolvimento
+* **Descrição:** Com base no processo definido, é construído um cronograma de desenvolvimento do projeto pela equipe de gerência e este é validado pela gerente sênior.
+* **Produto:** Cronograma de desenvolvimento.
+
 ### Realizar teste piloto
+* **Descrição:** Um teste piloto é feito com os atuais processo e cronograma de desenvolvimento, a fim de testá-los e refiná-los.
+* **Produto:** Nenhum.
+
 ### Refinar processo de desenvolvimento
+* **Descrição:** Com os dados recolhidos do teste piloto, o processo de desenvolvimento previamente definido é refinado.
+* **Produto:** Nenhum.
+
 ### Refinar cronograma
+* **Descrição:** O cronograma de desenvolvimento é atualizado de acordo com o refinamento do processo de desenvolvimento.
+* **Produto:** Nenhum.
+
 ### Utilizar processo e cronograma no time de desenvolvimento
+Descrição: Com os artefatos refinados, o processo e o cronograma são aplicados à equipe de desenvolvimento de maneira definitiva.
+Produto: Nenhum.
 
 ## Fase aprendizado
 ### Analisar e validar efeitos da solução
+* **Descrição:** Após os artefatos produzidos pelo processo de MPS terem sido aplicados à equipe, a equipe de gerência do projeto de melhoria analisa os resultados obtidos para concluir se os objetivos de melhoria foram alcançados ou não.
+* **Produto:** Nenhum.
 ### Propor ações futuras
+* **Descrição:** Finalizada a análise dos efeitos da solução, ações futuras são propostas pela equipe de gerência.
+* **Produto:** Nenhum.
 
 ## Processo de gestão de Recursos Humanos
 ### Mobilizar a equipe do projeto  
