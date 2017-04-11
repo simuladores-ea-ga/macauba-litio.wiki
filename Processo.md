@@ -87,28 +87,28 @@ Produto: Nenhum.
 
 ### Definir escopo da gerência de configuração
 * **Descrição:** A definição do escopo consiste em determinar quais serão as configurações realizadas no software, a fim de planejá-las posteriormente no processo.
-* **Produto:** Documento de Gestão de Configuração de Software.
+* **Produto:** Documento de Gestão de Configuração de _Software_.
 
 ### Definir ambiente de desenvolvimento
 * **Descrição:** Definir as características técnicas do ambiente de desenvolvimento, ou seja, pacotes que devem ser instalados, ferramentas que devem ser utilizadas, entre outros.
-* **Produto:**  Documento de Gestão de Configuração de Software.
+* **Produto:**  Documento de Gestão de Configuração de _Software_.
 
 ### Definir políticas de controle de versão
 * **Descrição:** Definir regras e convenções que os desenvolvedores deverão utilizar na ferramenta de controle de versão escolhida para o projeto.
-* **Produto:** Documento de Gestão de Configuração de Software.
+* **Produto:** Documento de Gestão de Configuração de _Software_.
 
 ### Definir ferramentas e infraestrutura
 * **Descrição:** Definir todas as ferramentas e todos os aspectos da infraestrutura que serão necessários no desenvolvimento.
-* **Produto:** Documento de Gestão de Configuração de Software.
+* **Produto:** Documento de Gestão de Configuração de _Software_.
 
 ### Definir política de identificação de configuração
 * **Descrição:** Definir a _baseline_ que conterá as configurações definidas no processo.
-* **Produto:** Documento de Gestão de Configuração de Software.
+* **Produto:** Documento de Gestão de Configuração de _Software_.
 
 ### Definir políticas de controle de mudanças
 * **Descrição:** Definir políticas nas mudanças das configurações, ou seja, onde as mudanças serão realizadas, quem será o responsável por elas e como serão aprovadas.
-* **Produto:** Documento de Gestão de Configuração de Software.
+* **Produto:** Documento de Gestão de Configuração de _Software_.
 
 ### Definir política de relato do status da configuração
 * **Descrição:** Definir onde o status de configuração e suas características como a descrição, o autor, a data e horário de cada uma delas serão registradas.
-* **Produto:** Documento de Gestão de Configuração de Software.
+* **Produto:** Documento de Gestão de Configuração de _Software_.
