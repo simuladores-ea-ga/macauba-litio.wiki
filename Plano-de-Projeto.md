@@ -1,0 +1,38 @@
+## 1. Contexto
+
+O contexto escolhido para aplicação do processo de MPS é um projeto de iniciação científica coordenado pela professora Maria Vitória, que trata de um simulador dos ciclos de vida da Macaúba e do Lítio. Este simulador tem como objetivo o auxílio de alunos das disciplinas de Engenharia e Ambiente e Gestão Ambiental.
+
+Este projeto foi iniciado em 2014 por alunos na disciplina de Computação Básica e hoje está sendo desenvolvido pelos alunos Igor Ribeiro Barbosa Duarte, João Vitor Araujo Moura e Vitor Barbosa de Araujo, todos alunos do curso de engenharia de software.
+
+Hoje, o simulador tem uma versão estável e está na fase de testes, onde serão avaliados os aspectos de usabilidade da aplicação.
+
+Após esta fase de testes, o simulador passará por uma reconstrução do seu código, onde a tecnologia de construção do simulador passará de C++ para Unity.
+
+## 2. Escopo
+### 2.1. Objetivos, premissas e restrições
+
+Não é utilizado, no momento, nenhum tipo de processo no projeto. Dessa forma, um dos objetivos principais da melhoria de processo é justamente a criação de um. Nele, estarão previstas atividades relacionadas à validação de entregas e de verificações de prazos de entrega.
+
+Dessa forma, os alicerces principais da melhoria consistem na construção de um processo e de um cronograma. Em suma, o que objetiva-se é:
+
+* Melhor visualização do processo por todos os integrantes ao defini-lo formalmente, sendo que o mesmo deve conter:
+  * Atividades para validação dos entregáveis
+  * Atividades de verificação do cumprimento do cronograma e suas respectivas ações corretivas
+* Melhor controle sobre o tempo do projeto ao definir formalmente um cronograma que prevê os entregáveis de trabalho
+
+### 2.2. Produtos relevantes
+
+| Produto | Responsável pela coleta | Meio de acesso | Controle de acesso |
+| :-: | :-: | :-: | :-: |
+| Documento de Riscos | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Plano de Gerenciamento de Recursos Humanos | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+|  | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
