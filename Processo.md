@@ -1,3 +1,9 @@
+[Fase iniciação](#fase-inicia%C3%A7%C3%A3o)    
+[Fase diagnóstico](#fase-diagn%C3%B3stico)    
+[Fase planejamento](#fase-planejamento)  
+[Fase ação](#fase-a%C3%A7%C3%A3o)     
+[Fase aprendizado](#fase-aprendizado)     
+  
 ## Fase iniciação
 ### Selecionar contexto
 * **Descrição:** Consiste em selecionar o contexto que será o alvo do processo de melhoria de processos.
