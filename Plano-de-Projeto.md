@@ -37,3 +37,33 @@ Dessa forma, os alicerces principais da melhoria consistem na construção de um
 | Plano de Implantação | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
 | Processo de desenvolvimento | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
 | Cronograma de desenvolvimento | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+
+## 3. Recursos
+
+Esta seção tem como objetivo definir os recursos humanos, materiais e infraestrutura que serão utilizados no projeto a ser desenvolvido.
+
+### 3.1. Recursos Humanos
+
+| Colaborador | Papel | Tempo Estimado (por semana) | Período |
+| :-: | :-: | :-: | :-: |
+| Maria Vitória Duarte Ferrari | Coordenadora do projeto | 2 horas | Todo o projeto |
+| João Vitor Araujo Moura | Gerente de projeto | 6 horas | Todo o projeto |
+| Renata Soares dos Santos | Gerente de projeto | 6 horas | Todo o projeto |
+| Victor Matias Navarro | Gerente de projeto | 6 horas | Todo o projeto |
+| Vítor Barbosa de Araujo | Gerente de projeto | 6 horas | Todo o projeto |
+
+### 3.2. Recursos materiais e de infraestrutura
+
+Os recursos materiais e de infraestrutura a serem utilizados durante a execução do processo de MPS estão listados abaixo:
+* Sala de reunião
+* Quadro branco
+* Computadores
+
+## 5. Riscos
+
+| Risco | Probabilidade | Impacto | Prioridade | Ação de mitigação | Ação de contingência |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| Integrantes saírem do projeto | Baixa | Alto | Baixa | Não há | O trabalho deverá ser reorganizado para os membros restantes |
+| Não cumprimento do cronograma | Média | Alta | Alta | Reuniões de controle sobre o progresso | Elaboração de um novo cronograma |
+| Falha na comunicação com a coordenadora do projeto | Baixa | Alto | Alta | Reuniões constantes com a coordenadora do projeto | Conseguir meios para poder se comunicar com a coordenadora |
+| Não entrega dos resultados da melhoria de processo | Média | Alta | Alta | Trabalho constante por parte dos membros | Entrega dos resultados após o fim da disciplina |
