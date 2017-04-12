@@ -90,6 +90,9 @@ Produto: Nenhum.
 * **Produto:** Proposta de ações futuras.
 
 ## Processo de gestão de Recursos Humanos
+
+![rh](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/rh.png)
+
 ### Mobilizar a equipe do projeto  
 * **Descrição:** Os gerentes de projeto devem selecionar e obter todos os recursos humanos necessários para o projeto.  
 * **Produto:** Nenhum.  
@@ -101,6 +104,8 @@ Produto: Nenhum.
 Produto: Nenhum.    
 
 ## Processo de definição dos requisitos dos _stakeholders_
+
+![requisitos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/requisitos.png)
 
 ### Definir features
 * **Descrição:** A definição das features é um processo que envolve identificar o que o produto fará para os usuários dele. As features preenchem a lacuna entre as necessidades dos stakeholders (domínio do problema) e os requisitos do software (domínio da solução). 
@@ -127,6 +132,8 @@ Produto: Nenhum.
 * **Produto:** _Backlog_ do time.
 
 ## Processo de gestão de riscos
+
+![riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/riscos.png)
 
 ### Identificar riscos
 * **Descrição:** Consiste em elencar os riscos que podem afetar o desenvolver do projeto. Além de listá-los procura-se entender algumas de suas características para que sejam analisadas posteriormente.
