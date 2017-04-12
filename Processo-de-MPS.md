@@ -8,7 +8,7 @@
 [Fase ação](#fase-a%C3%A7%C3%A3o)     
 [Fase aprendizado](#fase-aprendizado)     
   
-## Fase iniciação
+## Fase de iniciação
 ### Selecionar contexto
 * **Descrição:** Consiste em selecionar o contexto que será o alvo do processo de melhoria de processos.
 * **Produto:** Plano de projeto.
@@ -21,7 +21,7 @@
 * **Descrição:** Quando o Plano de Projeto for aprovado pela gerente sênior, é necessário definir a infraestrutura necessária para o processo de melhoria de processos.
 * **Produto:** Nenhum.
 
-## Fase diagnóstico
+## Fase de diagnóstico
 ### Definir objetivos de melhoria
 * **Descrição:** Definir quais são os objetivos de melhoria que deve ser alcançado com a melhoria de processos.
 * **Produto:** Objetivos de melhorias.
@@ -30,8 +30,8 @@
 * **Descrição:** Definir como será atingido as melhorias definidas na atividade anterior através de ações e quando devem ser feitas.
 * **Produto:** Objetivos de melhorias e cronograma.
 
-## Fase planejamento
-Os subprocessos definidos nessa fase estão descritos mais a frente neste documento.
+## Fase de planejamento
+![planejamento]()
 ### Definir prioridades
 * **Descrição:** Após a definição dos processos a serem aplicados, a equipe de gerência de projeto irá definir quais são os processos prioritários a serem aplicados no projeto.
 * **Produto:** Nenhum.
@@ -40,7 +40,9 @@ Os subprocessos definidos nessa fase estão descritos mais a frente neste docume
 * **Produto:** Plano de implantação.
 
 
-## Fase ação
+## Fase de ação
+![acao]()
+Os subprocessos definidos nessa fase estão descritos mais a frente neste documento.
 ### Definir processo de desenvolvimento do projeto
 * **Descrição:** Com base no plano de implantação, é construído um processo de desenvolvimento para o projeto com base no _framework Scrum_.
 * **Produto:** Processo de desenvolvimento.
@@ -71,7 +73,7 @@ Produto: Nenhum.
 * **Produto:** Nenhum.
 ### Propor ações futuras
 * **Descrição:** Finalizada a análise dos efeitos da solução, ações futuras são propostas pela equipe de gerência.
-* **Produto:** Nenhum.
+* **Produto:** Proposta de ações futuras.
 
 ## Processo de gestão de Recursos Humanos
 ### Mobilizar a equipe do projeto  
