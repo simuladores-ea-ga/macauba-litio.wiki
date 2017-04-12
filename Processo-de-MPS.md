@@ -1,19 +1,23 @@
-[Fase iniciação](#fase-de-inicia%C3%A7%C3%A3o)   		
+## Fases
+
+[Fase de iniciação](#fase-de-inicia%C3%A7%C3%A3o)   		
 * [Selecionar contexto](#selecionar-contexto)		
 * [Definir escopo](#definir-escopo)		
 * [Preparar infraestrutura](#preparar-infraestrutura)	
 	  
-[Fase diagnóstico](#fase-de-diagn%C3%B3stico)    
+[Fase de diagnóstico](#fase-de-diagn%C3%B3stico)    
 * [Definir objetivos de melhoria](#definir-objetivos-de-melhoria)
 * [Definir ações para as melhorias](#definir-a%C3%A7%C3%B5es-para-as-melhorias)	
 	 
-[Fase planejamento](#fase-de-planejamento)  
+[Fase de planejamento](#fase-de-planejamento)  
 * [Definir prioridades](#definir-prioridades)
 * [Definir processo de implantação](#definir-processo-de-implanta%C3%A7%C3%A3o)	  	
 
-[Fase ação](#fase-de-a%C3%A7%C3%A3o)     	
+[Fase de ação](#fase-de-a%C3%A7%C3%A3o)     	
   	
 [Fase aprendizado](#fase-de-aprendizado)   
+
+## Subprocessos
 
 [Processo de gestão de recursos humanos](#processo-de-gest%C3%A3o-de-recursos-humanos)
 
