@@ -37,6 +37,7 @@ Dessa forma, os alicerces principais da melhoria consistem na construção de um
 | Plano de Implantação | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
 | Processo de desenvolvimento | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
 | Cronograma de desenvolvimento | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
+| Proposta de ações futuras | Equipe de gerência | Wiki do projeto | Gerência: Leitura/Escrita / Outros: Leitura |
 
 ## 3. Recursos
 
