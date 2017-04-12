@@ -1,1 +1,0 @@
-O slide pode ser encontrado neste [link](https://docs.google.com/presentation/d/1H81XFZ-oXg8DD3TMkAjV6G8sSp5yhBAYk-Ztt2ZCUVs/edit?usp=sharing).
