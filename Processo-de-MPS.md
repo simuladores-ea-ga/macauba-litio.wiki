@@ -14,6 +14,10 @@
 [Fase ação](#fase-a%C3%A7%C3%A3o)     	
   	
 [Fase aprendizado](#fase-aprendizado)   
+
+![processo](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo.png)
+
+Para melhor visualização, o processo está disponível nesse [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo.png)
   
 ## Fase de iniciação
 
