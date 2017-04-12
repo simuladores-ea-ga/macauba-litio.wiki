@@ -22,7 +22,7 @@
 
 ## Fase de diagnóstico
 
-![diagnostico](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/diagnostico)
+![diagnostico](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/diagnostico.png)
 
 ### Definir objetivos de melhoria
 * **Descrição:** Definir quais são os objetivos de melhoria que deve ser alcançado com a melhoria de processos.
@@ -34,7 +34,7 @@
 
 ## Fase de planejamento
 
-![planejamento](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/planejamento)
+![planejamento](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/planejamento.png)
 
 ### Definir prioridades
 * **Descrição:** Após a definição dos processos a serem aplicados, a equipe de gerência de projeto irá definir quais são os processos prioritários a serem aplicados no projeto.
@@ -46,7 +46,7 @@
 
 ## Fase de ação
 
-![acao](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/acao)
+![acao](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/acao.png)
 
 * Os subprocessos definidos nessa fase estão descritos mais a frente neste documento.
 
@@ -76,7 +76,7 @@ Produto: Nenhum.
 
 ## Fase de aprendizado
 
-![aprendizado](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/aprendizado)
+![aprendizado](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/aprendizado.png)
 
 ### Analisar e validar efeitos da solução
 * **Descrição:** Após os artefatos produzidos pelo processo de MPS terem sido aplicados à equipe, a equipe de gerência do projeto de melhoria analisa os resultados obtidos para concluir se os objetivos de melhoria foram alcançados ou não.
