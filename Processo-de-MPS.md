@@ -1,19 +1,29 @@
-[Fase iniciação](#fase-inicia%C3%A7%C3%A3o)   		
+[Fase iniciação](#fase-de-inicia%C3%A7%C3%A3o)   		
 * [Selecionar contexto](#selecionar-contexto)		
 * [Definir escopo](#definir-escopo)		
 * [Preparar infraestrutura](#preparar-infraestrutura)	
 	  
-[Fase diagnóstico](#fase-diagn%C3%B3stico)    
+[Fase diagnóstico](#fase-de-diagn%C3%B3stico)    
 * [Definir objetivos de melhoria](#definir-objetivos-de-melhoria)
 * [Definir ações para as melhorias](#definir-a%C3%A7%C3%B5es-para-as-melhorias)	
 	 
-[Fase planejamento](#fase-planejamento)  
+[Fase planejamento](#fase-de-planejamento)  
 * [Definir prioridades](#definir-prioridades)
 * [Definir processo de implantação](#definir-processo-de-implanta%C3%A7%C3%A3o)	  	
 
-[Fase ação](#fase-a%C3%A7%C3%A3o)     	
+[Fase ação](#fase-de-a%C3%A7%C3%A3o)     	
   	
-[Fase aprendizado](#fase-aprendizado)   
+[Fase aprendizado](#fase-de-aprendizado)   
+
+[Processo de gestão de recursos humanos](#processo-de-gest%C3%A3o-de-recursos-humanos)
+
+[Processo de definição dos requisitos dos stakeholders](#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders)
+  
+[Processo de gestão de riscos](#processo-de-gest%C3%A3o-de-riscos)
+
+[Processo de gerência de configuração de software](#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
+
+----------------------------------
 
 ![processo](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo.png)
 
