@@ -1,8 +1,19 @@
-[Fase iniciação](#fase-inicia%C3%A7%C3%A3o)	  
-[Fase diagnóstico](#fase-diagn%C3%B3stico)    		
-[Fase planejamento](#fase-planejamento)  		
-[Fase ação](#fase-a%C3%A7%C3%A3o)     		
-[Fase aprendizado](#fase-aprendizado)     
+[Fase iniciação](#fase-inicia%C3%A7%C3%A3o)   		
+* [Selecionar contexto](#selecionar-contexto)		
+* [Definir escopo](#definir-escopo)		
+* [Preparar infraestrutura](#preparar-infraestrutura)	
+	  
+[Fase diagnóstico](#fase-diagn%C3%B3stico)    
+* [Definir objetivos de melhoria](#definir-objetivos-de-melhoria)
+* [Definir ações para as melhorias](#definir-a%C3%A7%C3%B5es-para-as-melhorias)	
+	 
+[Fase planejamento](#fase-planejamento)  
+* [Definir prioridades](#definir-prioridades)
+* [Definir processo de implantação](#definir-processo-de-implanta%C3%A7%C3%A3o)	  	
+
+[Fase ação](#fase-a%C3%A7%C3%A3o)     	
+  	
+[Fase aprendizado](#fase-aprendizado)   
   
 ## Fase de iniciação
 
