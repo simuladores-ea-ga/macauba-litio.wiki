@@ -153,6 +153,8 @@ Produto: Nenhum.
 
 ## Processo de gerência de configuração de _software_
 
+![gcs](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/gcs.png)
+
 ### Definir escopo da gerência de configuração
 * **Descrição:** A definição do escopo consiste em determinar quais serão as configurações realizadas no software, a fim de planejá-las posteriormente no processo.
 * **Produto:** Documento de Gestão de Configuração de _Software_.
