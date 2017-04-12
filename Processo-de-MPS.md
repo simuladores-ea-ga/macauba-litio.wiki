@@ -1,14 +1,13 @@
-[Fase iniciação](#fase-inicia%C3%A7%C3%A3o)   
-* [Selecionar contexto](#selecionar-contexto)
-* [Definir escopo](#definir-escopo)
-* [Preparar infraestrutura](#preparar-infraestrutura)
-
-[Fase diagnóstico](#fase-diagn%C3%B3stico)    
-[Fase planejamento](#fase-planejamento)  
-[Fase ação](#fase-a%C3%A7%C3%A3o)     
-[Fase aprendizado](#fase-aprendizado)     
+[Fase de iniciação](#fase-de-inicia%C3%A7%C3%A3o)
+[Fase de diagnóstico](#fase-de-diagn%C3%B3stico)    
+[Fase de planejamento](#fase-de-planejamento)  
+[Fase de ação](#fase-de-a%C3%A7%C3%A3o)     
+[Fase de aprendizado](#fase-de-aprendizado)     
   
 ## Fase de iniciação
+
+![iniciacao](https://github.com/Time5-Desenho/Wikalendario/wiki/img/iniciacao.png)
+
 ### Selecionar contexto
 * **Descrição:** Consiste em selecionar o contexto que será o alvo do processo de melhoria de processos.
 * **Produto:** Plano de projeto.
@@ -22,6 +21,9 @@
 * **Produto:** Nenhum.
 
 ## Fase de diagnóstico
+
+!(diagnostico)[https://github.com/Time5-Desenho/Wikalendario/wiki/img/diagnostico]
+
 ### Definir objetivos de melhoria
 * **Descrição:** Definir quais são os objetivos de melhoria que deve ser alcançado com a melhoria de processos.
 * **Produto:** Objetivos de melhorias.
@@ -31,7 +33,9 @@
 * **Produto:** Objetivos de melhorias e cronograma.
 
 ## Fase de planejamento
-![planejamento]()
+
+![planejamento](https://github.com/Time5-Desenho/Wikalendario/wiki/img/planejamento)
+
 ### Definir prioridades
 * **Descrição:** Após a definição dos processos a serem aplicados, a equipe de gerência de projeto irá definir quais são os processos prioritários a serem aplicados no projeto.
 * **Produto:** Nenhum.
@@ -41,8 +45,11 @@
 
 
 ## Fase de ação
-![acao]()
-Os subprocessos definidos nessa fase estão descritos mais a frente neste documento.
+
+![acao](https://github.com/Time5-Desenho/Wikalendario/wiki/img/acao)
+
+* Os subprocessos definidos nessa fase estão descritos mais a frente neste documento.
+
 ### Definir processo de desenvolvimento do projeto
 * **Descrição:** Com base no plano de implantação, é construído um processo de desenvolvimento para o projeto com base no _framework Scrum_.
 * **Produto:** Processo de desenvolvimento.
@@ -67,7 +74,10 @@ Os subprocessos definidos nessa fase estão descritos mais a frente neste docume
 Descrição: Com os artefatos refinados, o processo e o cronograma são aplicados à equipe de desenvolvimento de maneira definitiva.
 Produto: Nenhum.
 
-## Fase aprendizado
+## Fase de aprendizado
+
+![aprendizado](https://github.com/Time5-Desenho/Wikalendario/wiki/img/aprendizado)
+
 ### Analisar e validar efeitos da solução
 * **Descrição:** Após os artefatos produzidos pelo processo de MPS terem sido aplicados à equipe, a equipe de gerência do projeto de melhoria analisa os resultados obtidos para concluir se os objetivos de melhoria foram alcançados ou não.
 * **Produto:** Nenhum.
