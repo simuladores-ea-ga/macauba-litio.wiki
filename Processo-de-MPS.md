@@ -13,9 +13,17 @@
 * [Definir prioridades](#definir-prioridades)
 * [Definir processo de implantação](#definir-processo-de-implanta%C3%A7%C3%A3o)	  	
 
-[Fase de ação](#fase-de-a%C3%A7%C3%A3o)     	
-  	
-[Fase aprendizado](#fase-de-aprendizado)   
+[Fase de ação](#fase-de-a%C3%A7%C3%A3o)    
+* [Definir processo de desenvolvimento do projeto](#definir-processo-de-desenvolvimento-do-projeto)
+* [Definir cronograma de desenvolvimento](#definir-cronograma-de-desenvolvimento)
+* [Realizar teste piloto](#realizar-teste-piloto)
+* [Refinar processo de desenvolvimento](#refinar-processo-de-desenvolvimento) 	
+* [Refinar cronograma](#refinar-cronograma)
+* [Utilizar processo e cronograma no time de desenvolvimento](#utilizar-processo-e-cronograma-no-time-de-desenvolvimento)
+
+[Fase de aprendizado](#fase-de-aprendizado)   
+* [Analisar e validar efeitos da solução](#analisar-e-validar-efeitos-da-solu%C3%A7%C3%A3o)
+* [Propor ações futuras](#propor-a%C3%A7%C3%B5es-futuras)
 
 ## Subprocessos
 
