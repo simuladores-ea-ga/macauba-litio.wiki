@@ -9,10 +9,11 @@ Os papéis e responsabilidades dos integrantes do processo estão descritos na t
 | Colaborador | Papel | Responsabilidade |
 | :-: | :-: | :-: |
 | Maria Vitória Duarte Ferrari | Coordenadora do projeto |  Aprovar todos os produtos derivados das atividades do processo de melhoria de processos. |
-| João Vitor Araujo Moura | Gerente de projeto |  Realizar e monitorar as atividades do processo de melhoria de processos. |
+| João Vitor Araujo Moura | Gerente de projeto e Integrante do projeto Simulador EA/GA |  Realizar e monitorar as atividades do processo de melhoria de processos e desenvolver o produto do projeto. |
 | Renata Soares dos Santos | Gerente de projeto | Realizar e monitorar as atividades do processo de melhoria de processos. | 
 | Victor Matias Navarro | Gerente de projeto | Realizar e monitorar as atividades do processo de melhoria de processos. |
-| Vítor Barbosa de Araujo | Gerente de projeto | Realizar e monitorar as atividades do processo de melhoria de processos. |
+| Vítor Barbosa de Araujo | Gerente de projeto e Integrante do projeto Simulador EA/GA | Realizar e monitorar as atividades do processo de melhoria de processos e desenvolver o produto do projeto.|
+| Igor Ribeiro Barbosa Duarte | Integrante do projeto Simulador EA/GA |  Desenvolver o produto do projeto.|
 
 #### **3.2 Cronograma**
 
