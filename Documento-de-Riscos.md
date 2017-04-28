@@ -39,6 +39,8 @@ Para que seja possível qualificar os riscos é necessário definir critérios d
 
 ### 8. Matriz de probabilidade e impacto
 
+Abaixo é apresentado o resultado da intersecção entre os pesos atribuídos para a probabilidade e o impacto.
+
 <table class="tg">
   <tr>
     <th class="tg-031e">P\I<br></th>
