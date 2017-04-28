@@ -13,6 +13,9 @@
 * [**Fase de Ação**](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#fase-de-a%C3%A7%C3%A3o)
   * [Processo de Gestão de Riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-riscos)
     * [Documento de Riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Documento-de-Riscos) 
+  * [Processo de Gestão de Recursos Humanos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-recursos-humanos)
+  * [Processo de Definição dos Requisitos dos _Stakeholders_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders)
+  * [Processo de Gerência de Configuração de _Software_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
 
 * [**Fase de Aprendizado**](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#fase-de-aprendizado)
 
