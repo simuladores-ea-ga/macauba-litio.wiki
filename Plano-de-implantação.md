@@ -10,7 +10,7 @@ A melhoria de processo a ser implantada tem como finalidade mitigar problemas de
 
 A melhoria de processo tem como alvo o projeto Simuladores EA/GA. Esse projeto é um simulador de ciclo de vida de produto - focado na macaúba e no lítio - que tem como proposta ser uma ferramenta de ensino gamificada para alunos de Engenharia e Ambiente e Gestão Ambiental. Esse projeto tem como patrocinadora a doutora Maria Vitória Ferrari, professora das duas disciplinas no campus Gama da Universidade de Brasília.
 
-####  *1.3 Definições, Acrônimos e Abreviações*
+####  **1.3 Definições, Acrônimos e Abreviações**
 
 | Abreviação | Significado |
 | :-: | :-: |
