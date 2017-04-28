@@ -11,6 +11,8 @@
   * [Plano de Implantação](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Plano-de-implanta%C3%A7%C3%A3o)
 
 * [**Fase de Ação**](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#fase-de-a%C3%A7%C3%A3o)
+  * [Processo de Gestão de Riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-riscos)
+    * [Documento de Riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Documento-de-Riscos) 
 
 * [**Fase de Aprendizado**](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#fase-de-aprendizado)
 
