@@ -11,7 +11,14 @@ O processo de gerenciamento dos riscos e a descrição das atividades estão dis
 
 ### 5. Frequência de avaliação
 
+Os riscos serão avaliados durante as reuniões da equipe de Gerência de Projeto com a Gerente Sênior que ocorrerão na [Fase de Ação do processo de MPS](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#fase-de-a%C3%A7%C3%A3o).
+
 ### 6. Categoria dos riscos
+
+* **Técnico:** Riscos relacionados ao desenvolvimento técnico do _software_.
+* **Planejamento:** Riscos advindos da falha no planejamento da equipe gerência de projeto da melhoria de processos.
+* **Comunicação:** Riscos que surgem devido à falha de comunicação entre todos os _stakeholders_ do projeto.
+* **Gerência:**  Riscos relacionados à uma gerência ineficaz, ou seja, que não esteja realizando o controle, o monitoramento e o planejamento do projeto de forma satisfatória.
 
 ### 7. Definições de probabilidade e impacto dos riscos
 
@@ -37,7 +44,7 @@ Para que seja possível qualificar os riscos é necessário definir critérios d
 |Alto|Dificulta o desenvolvimento do projeto|4|
 |Muito Alto|Impossibilita o prosseguimento do projeto|5|
 
-### 8. Matriz de probabilidade e impacto
+### 8. Matriz de probabilidade e impacto 
 
 Abaixo é apresentado o resultado da intersecção entre os pesos atribuídos para a probabilidade e o impacto.
 
@@ -92,9 +99,30 @@ Abaixo é apresentado o resultado da intersecção entre os pesos atribuídos pa
   </tr>
 </table>
 
-### 9. Registro dos Riscos
+### 9. Prioridade
 
-### 10. Análise e resposta aos riscos
+Com base na matriz na seção 8 é possível determina o nível de prioridade de cada risco como consequência dos intervalos definidos.
+
+| Prioridade | Intervalo  |
+|------------|------------|
+|Baixa|1-5|
+|Média|6-15|
+|Alta|16-25|
+
+### 10. Registro dos Riscos
+
+
+### 11. Análise e resposta aos riscos
+|Risco|Probab.|Impacto|Prior.|Ação|Responsável|
+|-----|-------|-------|------|----|-----------|
+| RN01 | Baixa | Muito Alta | Média | Prevenir - Desenvolver processo de desenvolvimento | Gerentes de Projeto |
+|RN02 | Baixa | Alta | Média | Prevenir - Realizar as atividades do processo de definição de requisitos dos _stakeholders_  | Gerentes de Projeto |
+| RN03 | Moderada | Alta | Média |  Mitigar - Redefinir escopo e atividades entre os membros | Gerentes de Projeto |
+| RN04 | Baixa | Muito Alta | Média | Mitigar - Executar testes de desempenho | Gerentes de Projeto |
+| RN05 | Baixa | Muito Alta | Média | Prevenir - Definição de requisitos por meio de um processo e comunicação constante | Gerentes de Projeto |
+| RN06 | Baixa | Muito Alta | Média | Prevenir - Executar atividades do processo de gerência de recursos humanos a fim de aprimorar o relacionamento entre eles | Gerentes de Projeto |
+| RP01 | Alta | Muito Alta | Alta | Explorar - Executar atividades de motivação definidas no processo de gerenciamento de recursos humanos| Gerentes de Projeto |
+| RP02 | Alta | Muito Alta | Alta | Melhorar - Fazer um planejamento baseado no desempenho dos integrantes ao decorrer do projeto | Gerentes de Projeto |
 
 ### 11. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
