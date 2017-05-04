@@ -7,7 +7,20 @@ O processo de gerenciamento dos riscos e a descrição das atividades estão dis
 
 ### 3. Metodologia
 
+Os riscos são definidos com base no conhecimento prévio dos gerentes de projeto em relação aos problemas comuns a projetos de *software* e no conhecimento específico do projeto adquirido pelos desenvolvedores e pela gerente sênior. A partir das informações obtidas, foi feita uma análise SWOT, apresentando forças, fraquezas, oportunidades e ameaças para o projeto.
+
+![simulador-swot](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/swot.png)
+
 ### 4. Papéis e responsabilidades
+
+O monitoramento e controle dos riscos será feito pela equipe de melhoria, os responsáveis são:
+
+| Integrante | Papel |
+| --- | --- |
+| João Vitor Araujo | Gerente e Desenvolvedor do Projeto |
+| Renata Soares | Gerente de Projeto |
+| Victor Matias | Gerente de Projeto |
+| Vítor Barbosa | Gerente e Desenvolvedor do Projeto |
 
 ### 5. Frequência de avaliação
 
