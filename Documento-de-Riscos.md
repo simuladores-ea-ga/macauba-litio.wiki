@@ -124,6 +124,23 @@ Com base na matriz na seção 8 é possível determina o nível de prioridade de
 
 ### 10. Registro dos Riscos
 
+#### 10.1 Riscos Negativos
+
+| Causa   | Risco | Descrição  |  Impacto |
+| :-: | :-: | :-: | :-: |
+| Falha no planejamento | RN01 | Necessidade de trabalhar mais do que o planejado|Aumento do custo planejado |
+| Escopo mal definido |RN02 | Mudança no escopo | Replanejamento das atividades |
+| Desmotivação dos integrantes | RN03 | Membros desistirem da disciplina | Sobrecarga de trabalho  |
+| Baixa qualidade no desenvolvimento do produto | RN04  |  Projeto não ter um bom desempenho | Baixa usabilidade |
+| Gerente Sênior insatisfeita com o produto  | RN05 | O produto não atender às expectativas da Gerente Sênior | Projeto pode ser inutilizado |
+| Gerente Sênior insatisfeita com a equipe | RN06 | A Gerente Sênior não estar satisfeita com o desempenho dos integrantes da equipe| Desgaste na equipe de desenvolvimento e consequentemente resultar em um produto de baixa qualidade que não atende às necessidades da Gerente Sênior.|
+
+#### 10.2 Riscos Positivos
+
+| Causa   | Risco | Descrição  |  Impacto |
+|--------|-------|------------|----------|
+| Motivação com o projeto desenvolvido | RP01 | Interesse do cliente evoluir o projeto | Continuidade do projeto |
+| Alta produtividade da equipe | RP02 | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código |
 
 ### 11. Análise e resposta aos riscos
 |Risco|Probab.|Impacto|Prior.|Ação|Responsável|
