@@ -16,6 +16,7 @@
   * [Processo de Gestão de Recursos Humanos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-recursos-humanos)
   * [Processo de Definição dos Requisitos dos _Stakeholders_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders)
   * [Processo de Gerência de Configuração de _Software_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
+    * [Documento de Gestão de Configuração de Software](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Plano-de-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o-de-Software)
 
 * [**Fase de Aprendizado**](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#fase-de-aprendizado)
 
