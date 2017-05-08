@@ -36,10 +36,10 @@ Esta política é centrada no uso de três branches descritas abaixo:
 
 #### 5.2. Política de *commits*
 	
-Os *commits*seguirão as seguintes recomendações:
-* Um *commit*deve ser feito para cada componente funcional da funcionalidade descrita no nome da branch
-* O título do *commit*deve começar com um verbo no imperativo indicando o escopo dele
-* O título do *commit*não deve terminar com ponto final
+Os *commits* seguirão as seguintes recomendações:
+* Um *commit* deve ser feito para cada componente funcional da funcionalidade descrita no nome da branch
+* O título do *commit* deve começar com um verbo no imperativo indicando o escopo dele
+* O título do *commit* não deve terminar com ponto final
 * O título deve começar com letra maiúscula
 * O título deve ter 50 caracteres ou menos. Caso seja necessário mais de 50 caracteres para expressar o que foi feito no *commit*, deve-se pular uma linha e escrever um pequeno resumo do que foi realizado
 
