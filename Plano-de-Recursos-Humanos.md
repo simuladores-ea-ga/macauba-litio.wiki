@@ -18,3 +18,9 @@ Este documento visa esclarecer os aspectos relacionados ao pessoal envolvido no 
 | Membros | Responsabilidades |
 | :--: | :--: |
 | João Vitor Araujo Moura, Renata Soares dos Santos, Victor Matias Navarro, Vítor Barbosa de Araujo | <ul> <li>Planejar o gerenciamento do projeto</li> <li>Desenvolver o processo do projeto</li> <li>Garantir a melhoria da qualidade</li> <li>Monitorar e controlar a execução das atividades</li></ul> |
+
+#### 2.3. Coordenação do projeto
+
+| Membro | Responsabilidade |
+| :--: | :--: |
+| Maria Vitória Duarte Ferrari | <ul><li>Definir o escopo do projeto</li><li>Validar artefatos do projeto</li></ul> |
