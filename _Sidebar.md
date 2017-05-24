@@ -27,6 +27,6 @@
 * [Apresentação da Entrega 1](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Apresenta%C3%A7%C3%A3o-1)
 
 ------
-**Segunda Entrega**
+**Entrega 2**
 * [Princípios Ágeis e Metodologias de Desenvolvimento](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Princ%C3%ADpios-%C3%81geis-vs-Metodologias-de-Desenvolvimento-de-Software)
 * [Treinamento Organizacional](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinamento-Organizacional)
