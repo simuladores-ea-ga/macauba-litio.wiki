@@ -14,19 +14,19 @@ O CMMI é um modelo internacional de maturidade focado em melhoria de processo. 
  
 Tendo em vista a realidade do projeto, que é produzido por uma equipe de pequeno porte e origem brasileira, foi escolhido o modelo MPS.BR para ser o guia da definição e avaliação dos processos aplicados. Além disso, os processos definidos para o contexto do projeto estão mapeados com processos definidos na ISO 12207, o que inclui processos das duas categorias. Cada processo escolhido foi definido com base no GQM definido para a melhoria do processo.
 
-### Avaliação dos sub-processos da ISO 12207 do projeto de MPS de acordo com o MPS.br e CMMI
+## **Avaliação dos sub-processos da ISO 12207 do projeto de MPS de acordo com o MPS.br e CMMI**
  
-#### Processo de gerência de configuração de _software_
+### Processo de gerência de configuração de _software_
  
 O fluxograma deste sub-processo encontra-se neste [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software).
 
-##### **Nível:**
+#### **Nível:**
 Nível F do Modelo de Referência MR-MPS-SV:2012.
 
-##### **Propósito: **
+#### **Propósito: **
 O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou trabalho e disponibilizá-los a todos os envolvidos. 
  
-##### **Resultados Esperados:**
+#### **Resultados Esperados:**
 
 * GCO1 - Um Sistema de Gerência de Configuração é estabelecido e mantido 
 No processo são definidos sistema de controle de versões, sistema de controle de modificações e sistema de gerenciamento de construção nas atividades de definição do ambiente de desenvolvimento, das políticas de controle de versão, de identificação de configuração, de controle de mudanças e de relato de _status_ da configuração.
@@ -52,19 +52,19 @@ Uma das políticas definidas é a aprovação de uma _baseline_ antes de ser dis
 * GCO 8 - As informações de itens de configuração são comunicadas às partes interessadas
 Todas as decisões acerca da gerência de configuração do _software_ são comunicadas aos desenvolvedores e à gerente sênior e disponibilizadas no [repositório do GitHub](https://github.com/simuladores-ea-ga/macauba-litio/) para acesso contínuo.
  
-#### Processo de gerenciamento de riscos
+### Processo de gerenciamento de riscos
  
 O fluxograma deste sub-processo encontra-se neste [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-riscos).
 
-##### **Nível: **
+#### **Nível: **
 
 Nível C do Modelo de Referência MR-MPSSW:2012.
 
-##### **Propósito:**
+#### **Propósito:**
 
 O propósito do processo Gerência de Riscos é identificar, analisar, tratar, monitorar e reduzir continuamente os riscos em nível organizacional e de projeto. 
  
-##### **Resultados Esperados:**
+#### **Resultados Esperados:**
 
 * GRI1 - O escopo da gerência de riscos é determinado.
 		O escopo da gerência de riscos é o escopo da melhoria de processos de _software_, portanto é definido anteriormente.
@@ -93,16 +93,18 @@ Os riscos são priorizados, estimados e classificados de acordo com a matriz de 
 * GRI9 - Ações apropriadas são executadas para corrigir ou evitar o impacto do risco, baseadas na sua prioridade, probabilidade, consequência ou outros parâmetros definidos 
 Todas as ações preventivas definidas na atividade de planejar resposta são executadas a fim de evitar a ocorrência dos riscos relacionados à elas.
  
-#### Processo de definição de requisitos dos _stakeholders_
+### Processo de definição de requisitos dos _stakeholders_
+
+O fluxograma deste sub-processo encontra-se neste [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders)
  
-##### **Nível:**
+#### **Nível:**
 
 Nível G do Modelo de Referência MR-MPS-SV:2012
 
-##### **Propósito:**
+#### **Propósito:**
 O propósito do processo Gerência de Requisitos é gerenciar os requisitos do trabalho e dos componentes do trabalho e identificar inconsistências entre os requisitos, os planos do trabalho e os produtos do trabalho.
  
-##### **Resultados Esperados**
+#### **Resultados Esperados**
 
 * GRE1 - O entendimento dos requisitos é obtido junto aos fornecedores de requisitos.
 A Elicitação de requisitos é realizada em uma reunião com a gerente sênior do projeto que é também a cliente final.
@@ -119,14 +121,17 @@ Os documentos do processo de definição dos requisitos são revisados também p
 * GRE5 - Mudanças nos requisitos são gerenciadas ao longo do trabalho
 As mudanças solicitadas pela Gerente Sênior é avaliada pelos desenvolvedores para verificar se é possível incorporá-la no prazo determinado ou se é realmente necessária para o projeto.
  
-#### **Processo de gestão de recursos humanos**
-##### **Nível:**
+### **Processo de gestão de recursos humanos**
+
+O fluxograma deste sub-processo encontra-se neste [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-recursos-humanos)
+
+#### **Nível:**
 Nível G do MR-MPS-RH.
 
-##### **Propósito:**
+#### **Propósito:**
 O propósito do processo Gerência de Pessoas é estabelecer a comunicação e coordenação das pessoas para executarem os trabalhos necessários e garantir que essas pessoas tenham as informações e habilidades necessárias para tal e sejam adequadamente gerenciadas em relação ao desempenho percebido
  
-##### **Resultados Esperados:**
+#### **Resultados Esperados:**
 * GPE 1. As necessidades de educação, treinamento, habilidades e experiência das pessoas que executam as atividades designadas nos processos são identificadas, documentadas e mantidas.
 Os desenvolvedores já possuem os treinamentos e habilidades necessárias, porém haverá treinamentos acerca do processo.
  
