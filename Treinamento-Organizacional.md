@@ -1,6 +1,6 @@
-### Considere os objetivos e práticas específicas a área de processo de Treinamento Organizacional do CMMI for Development e:
+### Considere os objetivos e práticas específicas da área de processo de Treinamento Organizacional do CMMI for Development e:
 
-__a) Defina uma lista atividades que atenda os atenda__
+__a) Defina uma lista atividades que o atenda__
  
 Seguem, na ordem de execução, as atividades de um processo de treinamento organizacional tendo como base a área de processo do CMMI-DEV de mesmo nome
  
