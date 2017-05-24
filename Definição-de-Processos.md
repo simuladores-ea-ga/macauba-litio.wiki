@@ -158,3 +158,48 @@ O desempenho dos integrantes do projeto é monitorado pela gerência de melhoria
  
 * **GPE 9. Os problemas de desempenho são discutidos adequadamente e registros são mantidos.**
 Uma comunicação entre a equipe de melhoria de processos e a equipe de desenvolvimento é estabelecida para que facilite o monitoramento do desempenho.
+
+ 
+## Subprocesso de Garantia da Qualidade
+ 
+Para a garantia de qualidade, será utilizado o GQM (Goal-Question-Metric), uma abordagem de definição de métricas. Nela, há uma hierarquia que define objetivos de medição que geram questões, que devem ser respondidas através de métricas.
+
+![processo-qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.png)
+ 
+### Definir Plano de Projeto
+ 
+Nesta atividade, são coletadas as informações necessárias para a coleta de métricas, além de serem alocados esforços para a organização e motivação do time.
+ 
+### Definir Objetivo
+ 
+Consiste na definição do objetivo do programa de medição, a nível conceitual, por meio de templates.
+ 
+### Definir Questões
+ 
+Nesta atividade, são descritas as questões geradas pelo objetivo de medição. As questões são documentadas em uma Abstraction Sheet.
+ 
+**Artefato produzido**: Abstraction Sheet
+ 
+### Definir Métricas
+ 
+Consiste na definição das métricas relevantes ao plano de medição, isto é, as métricas capazes de responder às questões levantadas na etapa anterior.
+ 
+### Coletar Dados
+ 
+Nesta atividade, é executado tudo o que foi definido no plano de projeto, coletando as métricas propostas e arquivando os resultados.
+ 
+**Artefato produzido**: Relatório de Métricas
+ 
+### Interpretar Medições
+ 
+Nesta atividade, cada questão do objetivo deve ser analisada com os resultados produzidos na fase anterior. Todos os envolvidos do projeto analisam e interpretam as medições.
+ 
+### Definir Resposta
+ 
+A partir da análise feita na atividade anterior, deverão ser definidas respostas aos resultados encontrados, de forma a estabelecer uma melhoria contínua no processo.
+
+### Avaliar Objetivos Alcançados
+ 
+Nesta atividade, são mapeados todos os objetivos que foram alcançados a partir da interpretação dos resultados das métricas.
+ 
+**Artefato produzido**: Relatório de Avaliação
