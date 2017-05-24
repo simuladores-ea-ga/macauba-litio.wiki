@@ -208,4 +208,15 @@ Nesta atividade, são mapeados todos os objetivos que foram alcançados a partir
 
 ![exercicio-10](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/exercicio-10.png)
  
+## **Identificação dos problemas do projeto**
 
+Os problemas identificados estão descritos nos [objetivos de melhoria](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Objetivos-de-melhoria).
+
+Os fluxogramas dos processos/atividades para solução dos problemas encontrados estão nos links disponíveis abaixo:
+
+* [Processo de Gestão de Recursos Humanos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-recursos-humanos)
+* [Processo de Definição dos Requisitos dos _Stakeholders_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders)
+* [Processo de Gestão de Riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-riscos)
+* [Processo de Gerência de Configuração de _Software_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
+* [Atividade de definição do processo de desenvolvimento do projeto](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#definir-processo-de-desenvolvimento-do-projeto)
+* [Atividade de definição do cronograma do projeto](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#definir-cronograma-de-desenvolvimento)
