@@ -156,5 +156,5 @@ A equipe de desenvolvimento é responsável por entregar as versões do _softwar
 * **GPE 8. Os objetivos de desempenho são monitorados e revisados periodicamente ou por eventos.**
 O desempenho dos integrantes do projeto é monitorado pela gerência de melhoria de processos.
  
-* **GPE 9. Os problemas de desempenho são discutidos adequadamente e registros são mantidos. **
+* **GPE 9. Os problemas de desempenho são discutidos adequadamente e registros são mantidos.**
 Uma comunicação entre a equipe de melhoria de processos e a equipe de desenvolvimento é estabelecida para que facilite o monitoramento do desempenho.
