@@ -164,7 +164,7 @@ Uma comunicação entre a equipe de melhoria de processos e a equipe de desenvol
  
 Para a garantia de qualidade, será utilizado o GQM (Goal-Question-Metric), uma abordagem de definição de métricas. Nela, há uma hierarquia que define objetivos de medição que geram questões, que devem ser respondidas através de métricas.
 
-![processo-qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.png)
+![processo-qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.jpg)
  
 ### Definir Plano de Projeto
  
