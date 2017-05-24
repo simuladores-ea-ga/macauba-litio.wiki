@@ -26,3 +26,36 @@ __a) Defina a lista de subprocessos (nome e objetivo) e a lista de atividades re
  
 __b) Coloque estas atividades em um fluxograma e escolha uma delas para ser detalhada.__
 
+
+
+ 
+* Elicitação de Requisitos
+  - Definir Contexto
+  - Elicitar Requisitos
+  - Definir Product Backlog
+
+* Planejamento
+  - Definir aspectos da Sprint
+  - Definir cronograma preliminar
+
+* Desenvolvimento
+  - Realizar standups diários
+  - Definir relatório de testes
+  - Implementar funcionalidades
+  - Testar funcionalidades
+
+* Entrega e Manutenção
+  - Verificar mapeamento entre features e Product Backlog
+  - Capacitar pessoal que utilizará o software
+  - Formalizar entrega do software
+  - Fornecer manutenção de software
+ 
+É importante ressaltar que as atividades estão listadas em ordem. Ou seja, o fluxo de atividades é a ordem em que elas foram listadas.
+ 
+**Definir aspectos da Sprint**
+ 
+Essa atividade tem como objetivos os seguintes tópicos:
+* Definir tamanho da sprint de acordo com a necessidade do projeto. É importante ressaltar que esse tamanho varia comumente entre 2 semanas e 4 semanas.
+* Definir as atividades necessárias para o projeto. Como exemplo, pode-se citar retrospectiva da sprint, revisão da sprint ou planning poker.
+* Realizar o planejamento, a nível de funcionalidades, da sprint seguinte.
+* Após a definição das funcionalidades a serem implementadas, estas devem ser pontuadas de acordo com o nível de esforço a ser empregado para a sua implementação.
