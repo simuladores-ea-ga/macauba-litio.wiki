@@ -23,7 +23,7 @@ O fluxograma deste sub-processo encontra-se neste [link](https://github.com/simu
 #### **Nível:**
 Nível F do Modelo de Referência MR-MPS-SV:2012.
 
-#### **Propósito: **
+#### **Propósito:**
 O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou trabalho e disponibilizá-los a todos os envolvidos. 
  
 #### **Resultados Esperados:**
@@ -56,7 +56,7 @@ Todas as decisões acerca da gerência de configuração do _software_ são comu
  
 O fluxograma deste sub-processo encontra-se neste [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-riscos).
 
-#### **Nível: **
+#### **Nível:**
 
 Nível C do Modelo de Referência MR-MPSSW:2012.
 
@@ -135,7 +135,7 @@ O propósito do processo Gerência de Pessoas é estabelecer a comunicação e c
 * **GPE 1. As necessidades de educação, treinamento, habilidades e experiência das pessoas que executam as atividades designadas nos processos são identificadas, documentadas e mantidas.**
 Os desenvolvedores já possuem os treinamentos e habilidades necessárias, porém haverá treinamentos acerca do processo.
  
-* **GPE 2. Os treinamentos necessários para cada pessoa ou grupo de pessoas são identificados, planejados, executados e monitorados. **
+* **GPE 2. Os treinamentos necessários para cada pessoa ou grupo de pessoas são identificados, planejados, executados e monitorados.**
 O treinamento organização planejado será executado e monitoria pela equipe de gerência de melhoria de processos.
  
 * **GPE 3. Os treinamentos internos ou externos são avaliados e registros são mantidos incluindo ações corretivas quando necessário.**
@@ -147,7 +147,7 @@ As habilidades de cada integrante do projeto é mapeada e registrada.
 * **GPE 5. Os mecanismos ou métodos para comunicação interna da organização são estabelecidos e mantidos, incluem a comunicação de políticas, valores, práticas e eventos relacionados com a força de trabalho.**
 Todas as políticas acerca dos recursos humanos são definidas no processo de gerenciamento dos recursos humanos.
  
-*** GPE 6. As informações necessárias para a realização do trabalho são comunicadas prontamente e aos níveis hierárquicos adequados.**
+* **GPE 6. As informações necessárias para a realização do trabalho são comunicadas prontamente e aos níveis hierárquicos adequados.**  
 No processo de gerência dos recurso humanos é mapeada a hierarquia e suas respectivas funções no projeto.
  
 * **GPE 7. Os objetivos de desempenho mensuráveis das unidades de negócios e para cada pessoa são definidos, comunicados e documentados baseado no trabalho a ser realizado e/ou produtos de trabalho ou serviços a serem produzidos.**
