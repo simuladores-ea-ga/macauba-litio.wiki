@@ -203,3 +203,9 @@ A partir da análise feita na atividade anterior, deverão ser definidas respost
 Nesta atividade, são mapeados todos os objetivos que foram alcançados a partir da interpretação dos resultados das métricas.
  
 **Artefato produzido**: Relatório de Avaliação
+
+## Exercício - Aula 10 - Questão 1
+
+![exercicio-10](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/exercicio-10.png)
+ 
+
