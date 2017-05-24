@@ -28,5 +28,6 @@
 
 ------
 **Entrega 2**
-* [Princípios Ágeis e Metodologias de Desenvolvimento](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Princ%C3%ADpios-%C3%81geis-vs-Metodologias-de-Desenvolvimento-de-Software)
-* [Treinamento Organizacional](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinamento-Organizacional)
+* [Exercício 13 - Princípios Ágeis e Metodologias de Desenvolvimento](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Princ%C3%ADpios-%C3%81geis-vs-Metodologias-de-Desenvolvimento-de-Software)
+* [Exerício 11 e 12 - Treinamento Organizacional](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinamento-Organizacional)
+* [Exercícios 9 e 10 - Definição de processos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos)
