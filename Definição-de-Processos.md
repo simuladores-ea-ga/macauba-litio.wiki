@@ -115,7 +115,7 @@ O comprometimento da equipe técnica em relação aos requisitos é obtido atrav
 * **GRE3 - A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida**
 A dependência entre os requisitos e os produtos de trabalho é mapeada nos documentos gerados no processo.
  
-* **GRE4 - Revisões em planos e produtos derivados do trabalho são realizadas visando a identificar e corrigir inconsistências em relação aos requisitos **
+* **GRE4 - Revisões em planos e produtos derivados do trabalho são realizadas visando a identificar e corrigir inconsistências em relação aos requisitos**
 Os documentos do processo de definição dos requisitos são revisados também pela equipe de melhoria de processos, quanto pela gerente sênior e pelos desenvolvedores a fim de obter o melhor resultado possível.
  
 * **GRE5 - Mudanças nos requisitos são gerenciadas ao longo do trabalho**
