@@ -1,15 +1,11 @@
 ### 1. Épicos
  
-#### 1.1. Ciclo de vida da macaúba
- 
 * EP01 - Visualização e montagem das trilhas do ciclo de vida da macaúba
 * EP02 - Visualização de apoio à montagem das trilhas do ciclo de vida da macaúba
 * EP03 - Visualização de feedbacks em caso de acertos e erros durante a montagem da trilha 
 * EP04- Disponibilização de mecanismo para anotar dúvidas e sugestões sobre os simuladores.  
 
 ### 2. Features
-
-#### 2.1. Ciclo de vida da macaúba
 
 * FT1.1 - Visualizar trilhas
 * FT1.2 - Montar trilhas
