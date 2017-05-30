@@ -1,3 +1,9 @@
+* [Relação entre a 12207, MPS.br e CMMI](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#rela%C3%A7%C3%A3o-entre-a-12207-mpsbr-e-cmmi)
+* [Avaliação dos sub-processos da ISO 12207 do projeto de MPS de acordo com o MPS.br e CMMI](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#avalia%C3%A7%C3%A3o-dos-sub-processos-da-iso-12207-do-projeto-de-mps-de-acordo-com-o-mpsbr-e-cmmi)
+* [Sub-processo de Garantia da Qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#subprocesso-de-garantia-da-qualidade)
+* [Exercício - Aula 10 - Questão 1](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#exerc%C3%ADcio---aula-10---quest%C3%A3o-1)
+* [Questão 2 - Identificação de problemas no projeto](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#identifica%C3%A7%C3%A3o-dos-problemas-do-projeto)
+
 ## Definição de Processos
 
 ### Relação entre a 12207, MPS.br e CMMI
@@ -115,7 +121,7 @@ O comprometimento da equipe técnica em relação aos requisitos é obtido atrav
 * **GRE3 - A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida**
 A dependência entre os requisitos e os produtos de trabalho é mapeada nos documentos gerados no processo.
  
-* **GRE4 - Revisões em planos e produtos derivados do trabalho são realizadas visando a identificar e corrigir inconsistências em relação aos requisitos **
+* **GRE4 - Revisões em planos e produtos derivados do trabalho são realizadas visando a identificar e corrigir inconsistências em relação aos requisitos**
 Os documentos do processo de definição dos requisitos são revisados também pela equipe de melhoria de processos, quanto pela gerente sênior e pelos desenvolvedores a fim de obter o melhor resultado possível.
  
 * **GRE5 - Mudanças nos requisitos são gerenciadas ao longo do trabalho**
@@ -164,7 +170,7 @@ Uma comunicação entre a equipe de melhoria de processos e a equipe de desenvol
  
 Para a garantia de qualidade, será utilizado o GQM (Goal-Question-Metric), uma abordagem de definição de métricas. Nela, há uma hierarquia que define objetivos de medição que geram questões, que devem ser respondidas através de métricas.
 
-![processo-qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.png)
+![processo-qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.jpg)
  
 ### Definir Plano de Projeto
  
@@ -203,3 +209,20 @@ A partir da análise feita na atividade anterior, deverão ser definidas respost
 Nesta atividade, são mapeados todos os objetivos que foram alcançados a partir da interpretação dos resultados das métricas.
  
 **Artefato produzido**: Relatório de Avaliação
+
+## Exercício - Aula 10 - Questão 1
+
+![exercicio-10](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/exercicio-10.png)
+ 
+## **Identificação dos problemas do projeto**
+
+Os problemas identificados estão descritos nos [objetivos de melhoria](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Objetivos-de-melhoria).
+
+Os fluxogramas dos processos/atividades para solução dos problemas encontrados estão nos links disponíveis abaixo:
+
+* [Processo de Gestão de Recursos Humanos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-recursos-humanos)
+* [Processo de Definição dos Requisitos dos _Stakeholders_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders)
+* [Processo de Gestão de Riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-riscos)
+* [Processo de Gerência de Configuração de _Software_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
+* [Atividade de definição do processo de desenvolvimento do projeto](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#definir-processo-de-desenvolvimento-do-projeto)
+* [Atividade de definição do cronograma do projeto](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#definir-cronograma-de-desenvolvimento)
