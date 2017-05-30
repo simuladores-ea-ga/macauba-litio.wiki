@@ -17,6 +17,7 @@
   * [Processo de Definição dos Requisitos dos _Stakeholders_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders)
     * [Portfolio Backlog](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Portfolio-Backlog)
     * [Especificação Suplementar](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+    * [_Roadmap_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Roadmap)
     * [_Backlog_ do Time](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Backlog-do-Time)
   * [Processo de Gerência de Configuração de _Software_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
     * [Documento de Gestão de Configuração de Software](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Documento-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software)
