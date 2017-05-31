@@ -29,6 +29,7 @@
 
 **Apresentações**
 * [Apresentação da Entrega 1](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Apresenta%C3%A7%C3%A3o-1)
+* [Apresentação da Entrega 2](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Apresenta%C3%A7%C3%A3o-entrega-2)
 
 ------
 **Entrega 2**
