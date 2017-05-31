@@ -20,7 +20,7 @@ O CMMI é um modelo internacional de maturidade focado em melhoria de processo. 
  
 Tendo em vista a realidade do projeto, que é produzido por uma equipe de pequeno porte e origem brasileira, foi escolhido o modelo MPS.BR para ser o guia da definição e avaliação dos processos aplicados. Além disso, os processos definidos para o contexto do projeto estão mapeados com processos definidos na ISO 12207, o que inclui processos das duas categorias. Cada processo escolhido foi definido com base no GQM definido para a melhoria do processo.
 
-## **Avaliação dos sub-processos da ISO 12207 do projeto de MPS de acordo com o MPS.br e CMMI**
+## **Avaliação dos sub-processos da ISO 12207 do projeto de MPS de acordo com o MPS.br**
  
 ### Processo de gerência de configuração de _software_
  
