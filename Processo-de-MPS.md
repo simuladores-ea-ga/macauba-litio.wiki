@@ -228,12 +228,12 @@ Produto: Nenhum.
 
 ## Processo de garantia de qualidade
 
-![qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.png)
+![qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.jpg)
 
 Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#subprocesso-de-garantia-da-qualidade) para uma descrição mais detalhada do processo.
 
 
-## Processo de garantia de qualidade
+## Processo de treinamento organizacional
 
 ![treinamento-organizacional](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-treinamento-organizacional.png)
 
