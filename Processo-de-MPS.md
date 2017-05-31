@@ -35,6 +35,12 @@
 
 [Processo de gerência de configuração de software](#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
 
+[Processo de garantia de qualidade](#processo-de-garantia-de-qualidade)
+
+[Processo de treinamento organizacional](#processo-de-treinamento-organizacional)
+
+
+
 ----------------------------------
 
 ![processo](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo.png)
@@ -219,3 +225,16 @@ Produto: Nenhum.
 ### Definir política de relato do status da configuração
 * **Descrição:** Definir onde o status de configuração e suas características como a descrição, o autor, a data e horário de cada uma delas serão registradas.
 * **Produto:** Documento de Gestão de Configuração de _Software_.
+
+## Processo de garantia de qualidade
+
+![qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-qualidade.png)
+
+Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#subprocesso-de-garantia-da-qualidade) para uma descrição mais detalhada do processo.
+
+
+## Processo de garantia de qualidade
+
+![treinamento-organizacional](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-treinamento-organizacional.png)
+
+Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinamento-Organizacional) para uma descrição mais detalhada do processo.
