@@ -1,0 +1,1 @@
+A apresentação da segunda entrega encontra-se neste [link](https://docs.google.com/presentation/d/1knMZdEUWGH-caNRhHEOTE6iBM5uSUbhtx8ElTpLKl9s/edit?usp=sharing)
