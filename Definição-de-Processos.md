@@ -1,5 +1,5 @@
 * [Relação entre a 12207, MPS.br e CMMI](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#rela%C3%A7%C3%A3o-entre-a-12207-mpsbr-e-cmmi)
-* [Avaliação dos sub-processos da ISO 12207 do projeto de MPS de acordo com o MPS.br e CMMI](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#avalia%C3%A7%C3%A3o-dos-sub-processos-da-iso-12207-do-projeto-de-mps-de-acordo-com-o-mpsbr-e-cmmi)
+* [Avaliação dos sub-processos da ISO 12207 do projeto de MPS de acordo com o MPS.br e CMMI](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#avalia%C3%A7%C3%A3o-dos-sub-processos-da-iso-12207-do-projeto-de-mps-de-acordo-com-o-mpsbr)
 * [Sub-processo de Garantia da Qualidade](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#subprocesso-de-garantia-da-qualidade)
 * [Exercício - Aula 10 - Questão 1](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#exerc%C3%ADcio---aula-10---quest%C3%A3o-1)
 * [Questão 2 - Identificação de problemas no projeto](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#identifica%C3%A7%C3%A3o-dos-problemas-do-projeto)
