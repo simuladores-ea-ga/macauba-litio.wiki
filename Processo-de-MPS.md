@@ -238,3 +238,9 @@ Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%
 ![treinamento-organizacional](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-treinamento-organizacional.png)
 
 Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinamento-Organizacional) para uma descrição mais detalhada do processo.
+
+## Processo de avaliação
+
+![avaliacao](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-avaliacao.png)
+
+Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#subprocesso-de-avaliação-e-melhoria-do-processo-organizacional) para uma descrição mais detalhada do processo.
