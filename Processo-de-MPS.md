@@ -243,4 +243,30 @@ Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinament
 
 ![avaliacao](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-avaliacao.png)
 
-Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Defini%C3%A7%C3%A3o-de-Processos#subprocesso-de-avaliação-e-melhoria-do-processo-organizacional) para uma descrição mais detalhada do processo.
+### Planejar Avaliação
+* **Descrição:** 
+* **Produto:** Plano de Avaliação
+
+### Conduzir Avaliação Inicial
+* **Descrição:** 
+* **Produto:** 
+
+### Completar a Preparação da Avaliação
+* **Descrição:** 
+* **Produto:** 
+
+### Conduzir Avaliação Final
+* **Descrição:** 
+* **Produto:** 
+
+### Avaliar Execução do Processo de Avaliação
+* **Descrição:** 
+* **Produto:** 
+
+### Relatar Resultados
+* **Descrição:** 
+* **Produto:** Relatório de Avaliação
+
+### Registrar Resultados
+* **Descrição:** 
+* **Produto:** Plano de Melhorias
