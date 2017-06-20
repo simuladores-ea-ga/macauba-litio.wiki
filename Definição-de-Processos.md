@@ -165,6 +165,38 @@ O desempenho dos integrantes do projeto é monitorado pela gerência de melhoria
 * **GPE 9. Os problemas de desempenho são discutidos adequadamente e registros são mantidos.**
 Uma comunicação entre a equipe de melhoria de processos e a equipe de desenvolvimento é estabelecida para que facilite o monitoramento do desempenho.
 
+### Processo de avaliação
+
+O fluxograma deste sub-processo encontra-se neste [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-avalia%C3%A7%C3%A3o)
+ 
+#### **Nível:**
+Nível E do MR-MPS-SW. 
+ 
+#### **Propósito:**
+O propósito desse processo é definir o quanto os processos de melhoria afetam positivamente o desenvolvimento do produto e como eles são aplicados, ajudando a equipe a entender os objetivos de melhorias, planejar melhor e identificar pontos fortes e fracos.
+ 
+#### **Resultados Esperados:**
+* **AMP 1. A descrição das necessidades e os objetivos dos processos da organização são estabelecidos e mantidos** A wiki do repositório da equipe de desenvolvimento contém as definições dos processos organizacionais mantidos nesse [link](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS).
+ 
+* **AMP 2. As informações e os dados relacionados ao uso dos processos padrão para projetos específicos existem e são mantidos** O processo de requisitos foi aplicado e documentado na [wiki](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Portfolio-Backlog), bem como os processos de [riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Documento-de-Riscos) e [recursos humanos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/plano-de-recursos-humanos).
+ 
+* **AMP 3. Avaliações dos processos padrão da organização são realizadas para identificar seus pontos fortes, pontos fracos e oportunidades de melhoria** O processo de avaliação e melhoria está definido nos [processos de MPS](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS).
+ 
+* **AMP 4. Registros das avaliações realizadas são mantidos acessíveis** Ainda não foram realizadas avaliações.
+ 
+* **AMP 5. Os objetivos de melhoria dos processos são identificados e priorizados** Os objetivos de melhoria foram identificados e priorizados pela equipe de melhoria e mantidos [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Objetivos-de-melhoria).
+ 
+* **AMP 6. Um plano de implementação de melhorias nos processos é definido e executado, e os efeitos desta implementação são monitorados e confirmados com base nos objetivos de melhoria** Ainda não foi definido um plano de implementação de melhorias pois não houve nenhuma avaliação finalizada.
+ 
+* **AMP 7. Ativos de processo organizacional são implantados na organização** O processo e o cronograma construídos pela equipe de melhoria serão utilizados pela equipe de desenvolvimento.
+ 
+* **AMP 8. Os processos padrão da organização são utilizados em projetos a serem iniciados e, se pertinente, em projetos em andamento** Os processos padrão estão sendo definidos e ainda serão utilizados no projeto em andamento.
+ 
+* **AMP 9. A implementação dos processos padrão da organização e o uso dos ativos de processo organizacional nos projetos são monitorados** Há monitoramentos e avaliações planejados no processo de melhoria, os processos de [requisitos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-defini%C3%A7%C3%A3o-dos-requisitos-dos-stakeholders), [riscos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-riscos), [recursos humanos](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-gest%C3%A3o-de-recursos-humanos) e de [configuração de software](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software) estão sendo aplicados.
+ 
+* **AMP 10. Experiências relacionadas aos processos são incorporadas aos ativos de processo organizacional** As experiências relacionadas ao cronograma, requisitos, riscos, recursos humanos e [processo de desenvolvimento](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-Desenvolvimento-Simuladores-EA-GA) foram incorporadas aos ativos do processo organizacional.
+
+
  
 ## Subprocesso de Garantia da Qualidade
  
