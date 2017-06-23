@@ -23,6 +23,8 @@
   * [Processo de Gerência de Configuração de _Software_](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o-de-software)
     * [Documento de Gestão de Configuração de Software](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Documento-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software)
   * [Processo de Desenvolvimento](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-Desenvolvimento-Simuladores-EA-GA)
+  * [Processo de Avaliação](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#processo-de-avalia%C3%A7%C3%A3o)
+    * [Plano de Avaliação](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Plano-de-Avalia%C3%A7%C3%A3o)
 
 * [**Fase de Aprendizado**](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Processo-de-MPS#fase-de-aprendizado)
 
