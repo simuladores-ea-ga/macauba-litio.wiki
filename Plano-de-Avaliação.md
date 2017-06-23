@@ -32,13 +32,21 @@ O projeto selecionado para a realização da avaliação é o Simulador dos cicl
 
 | Dia | Atividade | Participantes |
 | :-: | :-: | :-: |
-| | | |
+| 26/06/17 | Verificar processo atual | Todos |
+| 27/06/17 | Verificar indicadores de implementação | Todos | 
+| 28/06/17 | Analisar dados | Todos | 
+| 31/06/17 | Auditar avaliação inicial | Todos |
 
 ##### 5.2. Cronograma de atividades da availação final
 
 | Dia | Atividade | Participantes |
 | :-: | :-: | :-: |
-| | | |
-
+| 03/07/17  | Obter contexto do projeto  | Todos |
+| 05/07/17  | Conseguir apoioda da gerente sênior  | Todos |
+| 06/07/17 - 07/07/17  | Coletar evidências iniciais do processo  | Todos |
+| 10/07/17  | Elaborar Plano de Avaliação  | Todos |
+| 11/07/17 - 14/07/17  | Coletar dados da execução do processo  | Todos |
+| 17/07/17  | Elaborar conclusões  | Todos |
+| 18/07/17  | Registrar resultados  | Todos |
 
 
