@@ -245,7 +245,7 @@ Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinament
 
 ### Planejar Avaliação
 * **Descrição:** Nessa atividade, a equipe de melhoria elaborará um plano de avaliação para definir as atividades, pessoas e recursos envolvidos nela, definindo também os objetivos da avaliação.
-* **Produto:** [Plano de Avaliação.](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Plano-de-Avalia%C3%A7%C3%A3o)
+* **Produto:** [Plano de Avaliação](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Plano-de-Avalia%C3%A7%C3%A3o).
 
 ### Conduzir Avaliação Inicial
 * **Descrição:** Uma avaliação inicial é executada pela equipe de melhoria para testar as diretrizes do plano de avaliação e refiná-las.
