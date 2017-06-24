@@ -244,29 +244,29 @@ Clique [aqui](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Treinament
 ![avaliacao](https://github.com/simuladores-ea-ga/macauba-litio/wiki/img/processo-avaliacao.png)
 
 ### Planejar Avaliação
-* **Descrição:** 
-* **Produto:** Plano de Avaliação
+* **Descrição:** Nessa atividade, a equipe de melhoria elaborará um plano de avaliação para definir as atividades, pessoas e recursos envolvidos nela, definindo também os objetivos da avaliação.
+* **Produto:** [Plano de Avaliação.](https://github.com/simuladores-ea-ga/macauba-litio/wiki/Plano-de-Avalia%C3%A7%C3%A3o)
 
 ### Conduzir Avaliação Inicial
-* **Descrição:** 
-* **Produto:** 
+* **Descrição:** Uma avaliação inicial é executada pela equipe de melhoria para testar as diretrizes do plano de avaliação e refiná-las.
+* **Produto:** Nenhum.
 
 ### Completar a Preparação da Avaliação
-* **Descrição:** 
-* **Produto:** 
+* **Descrição:** Após a avaliação inicial, o plano de avaliação é refinado e o ambiente, recursos e pessoas são preparados para a execução da avaliação final.
+* **Produto:** Nenhum.
 
 ### Conduzir Avaliação Final
-* **Descrição:** 
-* **Produto:** 
+* **Descrição:** A avaliação final é conduzida pela equipe de melhoria de acordo com o plano de avaliação.
+* **Produto:** Nenhum.
 
 ### Avaliar Execução do Processo de Avaliação
-* **Descrição:** 
-* **Produto:** 
+* **Descrição:** A equipe de melhoria avaliará o processo de avaliação para garantir que este cumpre seu propósito e está sendo executado de forma acurada.
+* **Produto:** Nenhum.
 
 ### Relatar Resultados
-* **Descrição:** 
-* **Produto:** Relatório de Avaliação
+* **Descrição:** Os resultados obtidos na avaliação final previamente executada são relatadas e mantidas em um relatório de avaliação.
+* **Produto:** Relatório de Avaliação.
 
 ### Registrar Resultados
-* **Descrição:** 
-* **Produto:** Plano de Melhorias
+* **Descrição:** De acordo com os resultados obtidos no relatório de avaliação, a equipe de melhoria registrará os resultados e irá propor melhorias para o processo da organização avaliada e definirá um plano de melhorias para esta.
+* **Produto:** Plano de Melhorias.
